@@ -1,0 +1,63 @@
+# Data Visualization with Matplotlib & Seaborn
+
+## Project Overview
+This project explores the Seaborn Tips dataset using Python. It uses Matplotlib and Seaborn to create meaningful visualizations and understand restaurant billing and tipping patterns.
+
+## Objectives
+- Explore and understand a real-world dataset.
+- Perform basic data analysis using Pandas and NumPy.
+- Create different types of data visualizations.
+- Identify relationships between numerical variables.
+- Present findings through a visualization dashboard.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+
+## Dataset
+**Seaborn Tips Dataset**
+
+- 244 rows
+- 7 columns
+- Contains restaurant bills, tips, customer details, and dining information.
+
+## Visualizations
+1. Histogram – Distribution of restaurant bills.
+2. Bar Chart – Average tips by day.
+3. Box Plot – Distribution of tips across different days.
+4. Scatter Plot – Relationship between total bill and tip.
+5. Correlation Heatmap – Relationships between numerical variables.
+6. Dashboard – Combined visualization of key charts.
+
+## Key Insights
+- Average restaurant bill: approximately $19.79.
+- Highest average tip: Sunday (approximately $3.26).
+- Lowest average tip: Friday (approximately $2.73).
+- Correlation between total bill and tip: approximately 0.676.
+- Higher restaurant bills tend to be associated with higher tips.
+
+## Data Cleaning and Analysis
+- Checked missing values.
+- Checked duplicate records.
+- Explored dataset structure and statistical summaries.
+- Analyzed numerical relationships.
+
+## Project Files
+- `Data_Visualization_Matplotlib_Seaborn.ipynb` – Main project notebook.
+- `tips_dashboard.png` – Visualization dashboard (upload this image separately).
+
+## How to Run
+1. Download the notebook from this repository.
+2. Open [Google Colab](https://colab.research.google.com/).
+3. Upload the `.ipynb` notebook.
+4. Run the cells from top to bottom.
+
+## Conclusion
+This project helped me understand data analysis and visualization using Python libraries. It provided practical experience in exploring datasets, creating charts, identifying patterns, and communicating insights through visualizations.
+
+---
+**Project completed as part of my Python Data Visualization learning journey.**
